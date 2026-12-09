@@ -47,4 +47,12 @@ function personalReport(tasks, now, name) {
     ...upcoming(tasks, now, 3).filter(t => t.owner === name).map(line),
   ].join('\n');
 }
-module.exports = { weeklyReport, personalReport, overdueByOwner, upcoming, groupByOwner };
+function dueTodayReport(tasks, now) {
+  const today = todayLocal(now);
+  const due = tasks.filter(t => !t.done && t.due === today).map(line);
+  return [
+    `Việc đến hạn ngày ${now.toLocaleDateString('vi-VN')}`,
+    ...(due.length ? due : ['- Không có việc nào']),
+  ].join('\n');
+}
+module.exports = { weeklyReport, personalReport, dueTodayReport, overdueByOwner, upcoming, groupByOwner };

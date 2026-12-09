@@ -1,0 +1,30 @@
+Báo cáo tuần đến 11/12/2026
+Tổng số việc: 7
+Đã xong: 1
+Quá hạn: 4
+Việc trễ theo người:
+- Nam: 2
+- An: 1
+- Bình: 0
+- Hà: 0
+- Chưa giao: 1
+Sắp đến hạn (thứ Bảy – thứ Hai):
+- Chuẩn bị demo · Bình · 14/12
+
+## Yêu cầu giao việc
+
+Mục tiêu:
+Thêm báo cáo những việc còn mở đến hạn đúng ngày người dùng chọn để cả nhóm biết cần xử lý việc gì trong ngày.
+
+Bối cảnh:
+Todo chạy bằng Node.js. `src/app.js` nhận ngày ở đối số thứ nhất và tên ở đối số thứ hai. Ngày 10/12/2026 có hai việc còn mở đến hạn, một việc của Nam và một việc chưa giao. Ngày 11/12/2026 không có việc đến hạn. Mở và làm việc trong repo `todo-s2`.
+
+Ràng buộc:
+Chỉ thêm chế độ chủ động chọn bằng lệnh `node src/app.js YYYY-MM-DD --today`. Dùng ngày địa phương và định dạng báo cáo sẵn có. Giữ nguyên thứ tự dữ liệu, dữ liệu mẫu, tệp test cũ, lệnh chạy test và đầu ra của các lệnh cũ. Ba dòng bảng tính đọc phải giữ nguyên vị trí và nội dung trong báo cáo tuần. Có thể tạo tệp test mới. Dừng sau khi báo kết quả để người giao tự kiểm và commit.
+
+Tiêu chí hoàn thành:
+- Ngày 10/12/2026 in tiêu đề `Việc đến hạn ngày 10/12/2026`, rồi đúng hai dòng `- Sửa lỗi đăng nhập · Nam · 10/12` và `- Cập nhật thư viện · Chưa giao · 10/12`, theo thứ tự đó. Chỉ lấy việc chưa xong có ngày hạn đúng bằng ngày đã nhập.
+- Ngày 11/12/2026 in tiêu đề tương ứng và dòng `- Không có việc nào`. Việc đã xong dù đến hạn đúng ngày cũng bị loại.
+- Các lệnh cũ cho báo cáo chung, báo cáo riêng và tên không có trong nhóm cho kết quả giống bản lưu và bản gốc. `npm test` chạy hết các test cũ và test mới.
+
+Bước 1 (duy nhất): Thêm báo cáo, nối vào CLI, thêm test mới cho ngày có việc và ngày trống hoặc chỉ có việc đã xong. Báo những tệp đã đổi, lệnh đã chạy và kết quả quan sát được.
